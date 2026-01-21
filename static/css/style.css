@@ -1,0 +1,25 @@
+body{
+    background-color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+p{
+    color: red;
+}
+#safari{
+    color: blue;
+}
+.men{
+    color: aqua;
+}
+#header{
+    background-color: lightblue;
+    text-align: center;
+    border:solid salmon;
+    padding: 0%;
+}
+#mad{
+    background-color: brown;
+    max-width: 80%;
+    margin:10px auto;
+    padding: 20px;
+}

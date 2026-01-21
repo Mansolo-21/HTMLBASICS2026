@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        h2{
+            color: red;
+            text-align: center;
+        }
+        form{
+            background-color: lightgray;
+            padding: 20px;
+            border-radius: 5px;
+            width: 50%;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <form >
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="fname"> Full Name:</label>
+        <input type="text" id="fname" required placeholder="Enter Your Full Name"><br><br>
+        <label for="email">Email Address</label>
+        <input type="email" id="email"  required placeholder="Enter Your Email"><br><br>
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone"   required placeholder="Phone No e.g 071174134"><br><br>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob"><br><br>
+        <label >Gender:</label><br>
+        <label for="male">Male</label>
+        <input type="radio"  id="male" name="Gender"><br>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="Gender"><br><br>
+        </fieldset><br>
+        <fieldset>
+        <legend>Academic Information</legend>
+        <label for="course">Course:</label>
+        <select id="course">
+            <option value="fullstack">Full Stack Software Development</option>
+            <option value="cybersecurity">Cyber Security</option>
+            <option value="datascience">Data Science</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="Python">Python</option>
+            <option value="Android">Android</option>
+        </select><br><br>
+        <label for="file">Upload File</label>
+        <input type="file" id="file" accept="doc,png,image/*"><br><br>
+        <label for="">Accept terms and Conditions</label>
+        <input type="checkbox" id="terms" required><br><br>
+        <input type="submit" value="Register">
+        </fieldset>
+    </form>
+    
+</body>
+</html>

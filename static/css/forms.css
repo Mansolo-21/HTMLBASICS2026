@@ -1,0 +1,38 @@
+body{
+    background-color:lightskyblue;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+h2{
+    color: black;
+    text-align: center;
+}
+#myform{
+    background-color: black;
+    width: 300px;
+    border: 2px solid white;
+    margin: 10px auto;
+    padding: 20px;
+    border-radius:5px;
+}
+input,textarea{
+    width: 100%;
+    border: 1px solid blue;
+    border-radius:5px ;
+    padding: 5px;
+}
+label{
+    font-weight: bold;
+    display: block;
+}
+#mybtn{
+    background-color:honeydew;
+    color: blue;
+    width: 100%;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+#mybtn:hover{
+    background-color: red;
+}
