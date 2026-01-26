@@ -22,3 +22,14 @@ body{
    50%{transform: translateX(800px); color: blue;}
    100%{transform: translateX(0px); color: whitesmoke;}
 }
+#mydiv{
+    width:300px;
+    height:200px;
+    background-color:blue;
+    animation: rotate 5s infinite;
+}
+@keyframes rotate {
+    0% {transform: rotate(0deg); background-color: blue;}
+    50% {transform: rotate(180deg); background-color: red;}
+    100% {transform: rotate(360deg); background-color: blue;}
+}
