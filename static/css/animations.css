@@ -1,0 +1,24 @@
+body{
+    background-color: lightgrey;
+
+}
+#para{
+    animation-name: myanimation;
+    animation-duration: 8s;
+    animation-iteration-count:infinite;
+}
+@keyframes myanimation {
+    0%   {color: red;}
+    25%  {color: yellow;}
+    50%  {color: blue;}
+    75%  {color: green;}
+    100% {color: orange;}
+}
+#firefox{
+    animation: move 8s 5;
+}
+@keyframes move {
+   0%{transform: translateX(0px); color: red;}
+   50%{transform: translateX(800px); color: blue;}
+   100%{transform: translateX(0px); color: whitesmoke;}
+}
