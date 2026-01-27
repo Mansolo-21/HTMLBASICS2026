@@ -1,0 +1,33 @@
+body{
+    background-color: aliceblue;
+    margin: 0;
+}
+#safari{
+    text-align: center;
+    background-color: lightcoral;
+    padding: 30px;
+}
+
+#services{
+    display: flex;
+    padding: 30px;
+}
+.dev{
+    background-color: beige;
+    border: 1px solid black;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+    text-align: center;
+    flex: 1;
+}
+
+
+@media(max-width: 760px){
+    body{
+        background-color: wheat;    
+    }
+    #services{
+        flex-direction: column;
+    }
+}
